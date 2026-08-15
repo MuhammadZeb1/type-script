@@ -1,3 +1,9 @@
 // assertion
-let digit = "34"
-let num :number = "34"
+// let digit: any = "34"
+// let num :number = (digit as string )
+
+
+
+const khan = document.getElementById("jjsjdj") as HTMLInputElement
+
+// 
