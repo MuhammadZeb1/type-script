@@ -1,5 +1,5 @@
 
-// type annotation
-let fullname = "khan"
+// type infreance
+// let fullname = "khan"
 
-fullname = 55
+// fullname = 55
