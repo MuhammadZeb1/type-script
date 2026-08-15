@@ -5,6 +5,7 @@ sub = 45
 
 // any any
 
-let names : any = sub
+let names : unknown = sub
 
-names = cxjcjx
+names = "cxjcjx"
+console.log(names)
