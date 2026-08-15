@@ -4,7 +4,7 @@
 // add("23",4)
 
 
-function add (num:number, num1:number, str:string, boo:boolean){
+function add (num:number, num1:number, str:string, boo:boolean):void{
     if (boo) {
       console.log(`${str}${num+num1}`)  
     }
