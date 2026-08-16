@@ -1,12 +1,14 @@
-let tea = {
+let tea : {
     names:string
-    price : umber;
-    isHot : Boolean
+    price : number;
+    isHot : boolean
 }
 
 tea = {
-    name :"ali",
+    names :"ali",
     price: 34,
+    isHot:true
+
 
 }
 
