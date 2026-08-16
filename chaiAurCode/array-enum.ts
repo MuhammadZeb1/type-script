@@ -20,3 +20,12 @@ const datamap : string[] = data.map((item) => {
     return item.name;
 });
 
+const chai:[string,number]=["ali",3]
+
+enum type {
+    SMALL,
+    LARGE,
+    MEDUIM
+}
+
+const size :type = type.LARGE
