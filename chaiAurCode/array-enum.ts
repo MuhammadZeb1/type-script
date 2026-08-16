@@ -20,6 +20,3 @@ const datamap : string[] = data.map((item) => {
     return item.name;
 });
 
-data.map((item)=>(
-    console.log("first")
-))
