@@ -19,10 +19,16 @@ type Tea ={
     ishot:boolean
 }
 
-const tea:Tea = {
-    name:"adrak chai",
-    price:23,
-    ishot:false
+// const tea:Tea = {
+//     name:"adrak chai",
+//     price:23,
+//     ishot:false
+// }
+// let names:string
+
+function chai(updates: Partial<Tea>) {
+    console.log("updates",updates)
 }
-let names:string
+
+chai({name:"khan"})
 
