@@ -2,7 +2,11 @@ import { Button } from './ui/button'
 import { Input } from './ui/input'
 import { useState, type ChangeEvent, type SubmitEvent } from "react";
 
-function AddTodo() {
+
+type AddTodoProps = {
+    onAddTodo: (text:string) => void
+}
+function AddTodo({ onAddTodo }: AddTodoProps) {
     const [text,SetText]= useState<string>("")
 
     const handleChange = (e:ChangeEvent<HTMLInputElement>) => {
@@ -11,7 +15,8 @@ function AddTodo() {
 
     const submit = (e:SubmitEvent<HTMLFormElement>) => {
         e.preventDefault()
-        alert(text)
+        onAddTodo(text)
+        SetText("")
     }
   return (
     <>
