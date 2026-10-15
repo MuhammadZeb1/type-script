@@ -1,0 +1,1 @@
+const khan: Array<string> = ["ali"]
